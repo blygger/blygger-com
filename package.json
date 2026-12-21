@@ -11,7 +11,7 @@
     "sync-vendor": "./scripts/sync-vendor.sh"
   },
   "dependencies": {
-    "fast-xml-parser": "5.10.1",
+    "fast-xml-parser": "5.12.1",
     "hono": "4.12.30",
     "ipaddr.js": "2.2.0"
   },
