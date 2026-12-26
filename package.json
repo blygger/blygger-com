@@ -11,17 +11,17 @@
     "sync-vendor": "./scripts/sync-vendor.sh"
   },
   "dependencies": {
-    "fast-xml-parser": "5.12.1",
-    "hono": "4.13.26",
-    "ipaddr.js": "2.2.0"
+    "fast-xml-parser": "5.12.2",
+    "hono": "5.0.6",
+    "ipaddr.js": "2.5.0"
   },
   "devDependencies": {
-    "@cloudflare/vitest-pool-workers": "0.18.6",
-    "@cloudflare/workers-types": "5.20260718.1",
+    "@cloudflare/vitest-pool-workers": "0.23.0",
+    "@cloudflare/workers-types": "5.20261223.1",
     "@types/node": "^26.1.1",
-    "typescript": "5.9.3",
-    "vitest": "4.1.11",
-    "wrangler": "4.112.0"
+    "typescript": "7.1.2",
+    "vitest": "5.1.2",
+    "wrangler": "4.177.0"
   },
   "$note": "Versions pinned exactly to blygger-spec/worker's resolved tree. npm 10.9's peer resolver crashes (arborist edgesOut TypeError) on the vitest / vitest-pool-workers range combination when left to float; the worker project already knows a set that works together."
 }
